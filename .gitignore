@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pdf
+.DS_Store
+secrets.toml
+.streamlit/secrets.toml
